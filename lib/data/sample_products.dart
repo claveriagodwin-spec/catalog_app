@@ -1,0 +1,68 @@
+import '../models/product.dart';
+
+const List<Product> sampleProducts = [
+  Product(
+    id: 1,
+    name: 'Wireless Headphones',
+    price: 2499.00,
+    category: 'Audio',
+    imagePath: 'assets/images/item 1.jpg',
+    description: 'Comfortable over-ear headphones with long battery life.',
+  ),
+  Product(
+    id: 2,
+    name: 'Smart Watch',
+    price: 4999.00,
+    category: 'Wearables',
+    imagePath: 'assets/images/item 2.png',
+    description: 'Tracks steps, sleep, and heart rate with a bright display.',
+  ),
+  Product(
+    id: 3,
+    name: 'Mechanical Keyboard',
+    price: 89.00,
+    category: 'Computers',
+    imagePath: 'assets/images/item 3.jpg',
+    description: 'Tactile keys with a sturdy aluminum frame.',
+  ),
+  Product(
+    id: 4,
+    name: 'Bluetooth Speaker',
+    price: 2999.00,
+    category: 'Audio',
+    imagePath: 'assets/images/item 4.jpg',
+    description: 'Portable speaker with clear sound and a water-resistant body.',
+  ),
+  Product(
+    id: 5,
+    name: 'Gaming Mouse',
+    price: 1049.00,
+    category: 'Computers',
+    imagePath: 'assets/images/item 5.jpg',
+    description: 'Lightweight mouse with adjustable DPI and a smooth grip.',
+  ),
+  Product(
+    id: 6,
+    name: 'Fitness Band',
+    price: 2499.00,
+    category: 'Wearables',
+    imagePath: 'assets/images/item 6.jpg',
+    description: 'Slim band for everyday activity tracking.',
+  ),
+  Product(
+    id: 7,
+    name: 'USB-C Hub',
+    price: 149.00,
+    category: 'Accessories',
+    imagePath: 'assets/images/item7.jpeg',
+    description: 'Adds HDMI, USB, and card reader ports to your laptop.',
+  ),
+  Product(
+    id: 8,
+    name: 'Laptop Stand',
+    price: 399.00,
+    category: 'Accessories',
+    imagePath: 'assets/images/item8.jpg',
+    description: 'Foldable aluminum stand that raises your screen to eye level.',
+  ),
+];
